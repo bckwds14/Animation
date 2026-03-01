@@ -1,0 +1,109 @@
+body{
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: linear-gradient(135deg, #f5f7fa, #e4ecf5);
+}
+header{
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}   
+nav{
+    background-color: #333;
+    text-align: center;
+    padding: 10px;
+}
+nav a{
+    color: white;
+    margin: 0 15px;  
+    text-decoration: none; 
+    transition: 0.3s;
+    font-weight: 500;
+}
+nav a:hover{
+    color: #00d4ff;
+}
+section{
+    padding: 40px;
+    text-align: center;
+    perspective: 1000px;
+}
+div{
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 250px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+div:hover{
+    transform: scale(1.1);
+}
+.rotate:hover{
+    transform: rotate(5deg);
+}
+.slide:hover{
+    transform: translateY(-10px);
+}
+.combo:hover{
+    transform: scale(1.05) rotate(-2deg);
+}
+.btn{
+    padding: 15px 25px;
+    border: none;
+    background-color: #00aaff;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.btn:hover{
+    transform: scale(1.1);
+    background-color: #008ecc;
+    cursor: pointer;
+}
+section:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.new{
+    transform-style: preserve-3d;
+    transition: 0.5s;
+}
+.new:hover{
+    transform: rotateY(25deg) rotateX(10deg) scale(1.1);
+    box-shadow: 0 25px 40px rgba(0,0,0,0.3);
+}
+.new-skew{
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    width: 260px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.5s;
+    transform-origin: center;
+    cursor: pointer;
+    transform-style: preserve-3d;
+    backface-visibility: visible;
+}
+.new-skew:hover{
+    transform: skewX(10deg) scale(1.1) translateY(-15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    background-color: linear-gradient(135deg, #00aaff, #0066ff);
+    color: white;
+}
+.new-skew:hover h3{
+    color: #ffeb3b; /* жовтий заголовок */
+}
+.new-skew:hover p {
+    color: #ffffff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+.new-skew p{
+    color: #555;    
+}
+.new-skew h3{
+    color: #ffffff;
+     transition: 0.4s;
+}
